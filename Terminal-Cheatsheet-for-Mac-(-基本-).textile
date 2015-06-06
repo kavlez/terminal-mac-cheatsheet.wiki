@@ -42,10 +42,10 @@ h3. 核心命令
 
 h3. 命令历史
 
-| history n | Shows the stuff typed - add a number to limit the last n items |
-| ctrl-r | Interactively search through previously typed commands |
-| ![value] | Execute the last command typed that starts with 'value' |
-| !! | Execute the last command typed |
+| history n | 列出最近执行过的n条命令 |
+| ctrl-r | 检索之前执行过的命令 |
+| ![value] | 执行最近以'value'开始的命令 |
+| !! | 执行最近执行过的命令 |
 
 
 h3. 文件管理
